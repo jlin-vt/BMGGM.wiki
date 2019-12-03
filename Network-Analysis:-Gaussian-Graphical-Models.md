@@ -43,9 +43,9 @@ where <a href="https://www.codecogs.com/eqnedit.php?latex=$\lambda$" target="_bl
 We apply methods described above to reveal the dependence structure for the breast cancer gene expression data. According to literature, American white women were slightly more likely to develop breast cancer than African American, Hispanic, and Asian women. Therefore, our goal is to compare differential networks among racial groups to better understand the genetic difference. In this example, genes can be viewed as random variables. The figure below shows networks for white women and non-white women, where the color represent the pathway (genes can be grouped into pathways).
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/jlin-vt/BMGGM/images/nw.png" width="50%" height="50%"/></p>
+  <img src="https://raw.githubusercontent.com/wiki/jlin-vt/BMGGM/images/nw.png" width="75%" height="75%"/></p>
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/jlin-vt/BMGGM/images/w.png" width="50%" height="50%"/></p>
+<img src="https://raw.githubusercontent.com/wiki/jlin-vt/BMGGM/images/w.png" width="75%" height="75%"/></p>
 
 The results show that the graph of white women has more edges than that of non-white women which is consistent with the literature.
 
